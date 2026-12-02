@@ -1,3 +1,5 @@
+#resumo será criado partindo da IA paga que neste caso é a OpenAI modelo gpt-5.4-mini
+
 import os
 from dotenv import load_dotenv
 from scraper import fetch_website_contents
